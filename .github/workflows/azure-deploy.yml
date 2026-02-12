@@ -30,7 +30,7 @@ jobs:
         with:
           dotnet-version: ${{ env.DOTNET_VERSION }}
 
-      # Perform additional steps such as running tests, if needed
+      # Perform additional steps such as running tests
 
       - name: "Build and prepare .NET project for deployment"
         run: dotnet publish --configuration Release --output ./output
